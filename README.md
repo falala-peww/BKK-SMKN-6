@@ -7,22 +7,22 @@
 ## Tangkapan Layar Aplikasi
 
 ### Menu Lowongan
-![Menu Lowongan](screenshots_lowongan.jpg)
+![Menu Lowongan](screenshots/screenshots_lowongan.jpeg)
 
 ### Detail Lowongan
-![Detail Lowongan](screenshots_detail_lowongan.jpg)
+![Detail Lowongan](screenshots/screenshots_detail_lowongan.jpg)
 
 ### Menu Berita
-![Menu Berita](screenshots_berita.jpg)
+![Menu Berita](screenshots/screenshots_berita.jpeg)
 
 ### Detail Berita
-![Detail Berita](screenshots_detail_berita.jpg)
+![Detail Berita](screenshots/screenshots_detail_berita.jpg)
 
 ### Menu Perusahaan
-![Menu Perusahaan](screenshots_perusahaan.jpg)
+![Menu Perusahaan](screenshots/screenshots_perusahaan.jpeg)
 
 ### Detail Perusahaan
-![Detail Perusahaan](screenshots_detail_perusahaan.jpg)
+![Detail Perusahaan](screenshots/screenshots_detail_perusahaan.jpg)
 
 ### Fitur Lokasi
-![Fitur Detail](screenshots_lokasi.jpg)
+![Fitur Detail](screenshots/screenshots_lokasi.jpeg)
